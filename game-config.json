@@ -1,0 +1,25 @@
+{
+  "configVersion": 1,
+  "resources": {
+    "maintenanceIncomeMult": 1,
+    "engineeringIncomeMult": 1,
+    "steelProductionMult": 1,
+    "electronicsProductionMult": 1,
+    "sparesProductionMult": 1,
+    "techPointsMult": 1,
+    "salaryCostMult": 1
+  },
+  "challenges": {
+    "dailyTarget": 1,
+    "dailyRewardBudget": 1500,
+    "dailyRewardTech": 15,
+    "weeklyTarget": 3,
+    "weeklyRewardBudget": 6000,
+    "weeklyRewardTech": 60,
+    "streakBonusPerDay": 100,
+    "clientVisitBaseReward": 400,
+    "comebackBonusPct": 10,
+    "comebackBonusCap": 5000
+  },
+  "goals": []
+}
